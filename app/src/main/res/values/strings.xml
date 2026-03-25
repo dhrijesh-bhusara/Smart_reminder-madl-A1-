@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Smart Desk</string>
+    <string name="welcome_msg">Elevate your productivity</string>
+    <string name="new_task">Master Record</string>
+</resources>

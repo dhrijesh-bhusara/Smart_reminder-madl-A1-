@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hacker_black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Neo-Brutalism Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp"
+            android:fontFamily="monospace"
+            android:text="Smart Reminder\n[LOG_ASSIGNMENT]_"
+            android:textColor="@color/neon_green"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <!-- Input Section: High-contrast, flat boxes -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/hacker_grey_surface"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Order: Time and Category at the TOP -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="> SET_TIME"
+                android:textColor="@color/hacker_text_grey"
+                android:textSize="12sp"
+                android:fontFamily="monospace" />
+            <EditText
+                android:id="@+id/etDueTime"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@color/hacker_black"
+                android:focusable="false"
+                android:clickable="true"
+                android:padding="12dp"
+                android:textColor="@color/neon_green"
+                android:fontFamily="monospace"
+                android:hint="00:00_HR"
+                android:textColorHint="#4439FF14" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="> CATEGORY_TAG"
+                android:textColor="@color/hacker_text_grey"
+                android:textSize="12sp"
+                android:fontFamily="monospace" />
+            <EditText
+                android:id="@+id/etCategory"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@color/hacker_black"
+                android:padding="12dp"
+                android:textColor="@color/hacker_text_white"
+                android:fontFamily="monospace"
+                android:hint="Enter_Tag"
+                android:textColorHint="#66FFFFFF" />
+
+            <!-- Title and Description at the BOTTOM -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="> SUBJECT_NAME"
+                android:textColor="@color/hacker_text_grey"
+                android:textSize="12sp"
+                android:fontFamily="monospace" />
+            <EditText
+                android:id="@+id/etSubjectName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@color/hacker_black"
+                android:padding="12dp"
+                android:textColor="@color/hacker_text_white"
+                android:fontFamily="monospace"
+                android:hint="Identify_Subject"
+                android:textColorHint="#66FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="> DESCRIPTION_LOG"
+                android:textColor="@color/hacker_text_grey"
+                android:textSize="12sp"
+                android:fontFamily="monospace" />
+            <EditText
+                android:id="@+id/etAssignmentDesc"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/hacker_black"
+                android:gravity="top"
+                android:padding="12dp"
+                android:textColor="@color/hacker_text_white"
+                android:fontFamily="monospace"
+                android:hint="Details_String..."
+                android:textColorHint="#66FFFFFF" />
+
+            <TextView
+                android:id="@+id/tvStudyLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="LOC: UNAVAILABLE"
+                android:textColor="@color/hacker_text_grey"
+                android:textSize="11sp"
+                android:fontFamily="monospace" />
+
+            <Button
+                android:id="@+id/btnFetchPin"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/hacker_black"
+                android:text="PIN_GPS_COORDS"
+                android:textColor="@color/hacker_text_white"
+                android:fontFamily="monospace"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/hacker_text_grey" />
+
+            <Button
+                android:id="@+id/btnCommitAssignment"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/neon_green"
+                android:text="EXECUTE_SAVE"
+                android:textColor="@color/hacker_black"
+                android:textStyle="bold"
+                android:fontFamily="monospace" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLaunchRoster"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@android:color/transparent"
+            android:text="[ VIEW_ACTIVE_ROSTER ]"
+            android:textColor="@color/neon_green"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

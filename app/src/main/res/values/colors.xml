@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Midnight & Cyan Dark Mode -->
+    <color name="background_dark">#0B101E</color>
+    <color name="surface_dark">#151C2C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E9EBB</color>
+    <color name="accent_cyan">#00E5FF</color>
+
+    <!-- Hacker Theme Colors -->
+    <color name="hacker_black">#000000</color>
+    <color name="neon_green">#00FF41</color>
+    <color name="hacker_grey_surface">#121212</color>
+    <color name="hacker_text_grey">#888888</color>
+    <color name="hacker_text_white">#FFFFFF</color>
+
+    <!-- Glassmorphism Colors -->
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_stroke">#4DFFFFFF</color>
+
+    <!-- Mapping to standard names for theme compatibility -->
+    <color name="primary">@color/background_dark</color>
+    <color name="primary_light">@color/surface_dark</color>
+    <color name="primary_dark">#050810</color>
+    <color name="secondary">@color/text_secondary</color>
+    <color name="accent">@color/accent_cyan</color>
+    <color name="background">@color/background_dark</color>
+    <color name="surface">@color/surface_dark</color>
+
+    <!-- Priority Colors (Adjusted for Dark Theme) -->
+    <color name="priority_high">#FF5252</color>
+    <color name="priority_medium">#FFD740</color>
+    <color name="priority_low">#69F0AE</color>
+
+    <!-- Category Colors -->
+    <color name="cat_work">#448AFF</color>
+    <color name="cat_work_text">#FFFFFF</color>
+    <color name="cat_personal">#7C4DFF</color>
+    <color name="cat_personal_text">#FFFFFF</color>
+    <color name="cat_other">#90A4AE</color>
+    <color name="cat_other_text">#FFFFFF</color>
+</resources>

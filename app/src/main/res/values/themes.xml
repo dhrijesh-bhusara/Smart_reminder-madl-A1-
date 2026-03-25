@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AssignmentPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main theme colors -->
+        <item name="colorPrimary">@color/background_dark</item>
+        <item name="colorPrimaryVariant">#050810</item>
+        <item name="colorSecondary">@color/text_secondary</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+
+        <!-- Background and Surface -->
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Material Components Styles -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    </style>
+
+    <style name="Theme.AssignmentPlanner" parent="Base.Theme.AssignmentPlanner" />
+
+    <!-- Premium Cyan TimePicker Theme Overlay -->
+    <style name="CyanTimePicker" parent="Theme.Material3.Dark.Dialog">
+        <item name="colorAccent">@color/accent_cyan</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:headerBackground">@color/surface_dark</item>
+        <item name="android:numbersTextColor">@color/accent_cyan</item>
+        <item name="android:numbersSelectorColor">@color/accent_cyan</item>
+        <item name="android:windowBackground">@color/surface_dark</item>
+    </style>
+</resources>
